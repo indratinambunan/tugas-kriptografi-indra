@@ -234,7 +234,7 @@ Fitur:
 Menjalankan program:
 
 ```bash
-streamlit run stego_app.py
+python -m streamlit run stego_app.py
 ```
 
 Input:
