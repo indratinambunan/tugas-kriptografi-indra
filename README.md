@@ -6,7 +6,7 @@ Repository ini berisi implementasi beberapa algoritma kriptografi dan steganogra
 
 ## Anggota / Identitas
 
-- Nama : Indra Jeremia
+- Nama : Indra Jeremia Tinambunan
 - NIM  : 231112760
 
 ---
