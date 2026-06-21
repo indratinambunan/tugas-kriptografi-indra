@@ -6,8 +6,8 @@ Repository ini berisi implementasi beberapa algoritma kriptografi dan steganogra
 
 ## Anggota / Identitas
 
-- Nama : Indra Jeremia Tinambunan
-- NIM  : 231112760
+- Nama : Indra Jeremia  
+- NIM  : 231112760  
 
 ---
 
@@ -35,7 +35,7 @@ Menjalankan program:
 python sha256_module.py
 ```
 
-Input yang dimasukkan:
+Input:
 
 ```text
 Masukkan Nama Lengkap
@@ -72,14 +72,6 @@ File:
 rsa_signature.py
 ```
 
-Fitur:
-
-- Generate bilangan prima p dan q (6–7 digit)
-- Key generation
-- Signing
-- Verification
-- Uji integritas
-
 Menjalankan:
 
 ```bash
@@ -107,14 +99,6 @@ File:
 ```bash
 elgamal_signature.py
 ```
-
-Fitur:
-
-- Generate prime number 6–7 digit
-- Key generation
-- Signing
-- Verification
-- Integrity checking
 
 Menjalankan:
 
@@ -144,14 +128,6 @@ File:
 schnorr_signature.py
 ```
 
-Fitur:
-
-- Menggunakan bilangan 32-bit
-- Key generation
-- Signing
-- Verification
-- Integrity checking
-
 Menjalankan:
 
 ```bash
@@ -179,14 +155,6 @@ File:
 ```bash
 dsa_signature.py
 ```
-
-Fitur:
-
-- Bilangan prima 32-bit
-- Key generation
-- Signing
-- Verification
-- Integrity checking
 
 Menjalankan:
 
@@ -222,14 +190,6 @@ Metode:
 - Menyisipkan pesan pada channel Blue
 - Extraction pesan
 - Menghitung PSNR
-
-Fitur:
-
-- Upload image minimal 250x250
-- Embed secret message
-- Extract hidden message
-- Download stego image
-- Perhitungan PSNR
 
 Menjalankan program:
 
@@ -271,39 +231,8 @@ cd tugas-kriptografi-indra
 Install dependency:
 
 ```bash
-pip install streamlit pillow numpy
-```
-
-Atau:
-
-```bash
 python -m pip install streamlit pillow numpy
 ```
-
----
-
-# Struktur Project
-
-```bash
-tugas-kriptografi-indra/
-│
-├── sha256_module.py
-├── rsa_signature.py
-├── elgamal_signature.py
-├── schnorr_signature.py
-├── dsa_signature.py
-├── stego_app.py
-└── README.md
-```
-
----
-
-# Teknologi
-
-- Python
-- Streamlit
-- NumPy
-- Pillow
 
 ---
 
